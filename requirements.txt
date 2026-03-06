@@ -1,0 +1,12 @@
+# AWS SDK for Bedrock Runtime
+aws-sdk-bedrock-runtime>=0.1.0
+smithy-aws-core>=0.1.0
+
+# Audio processing
+pyaudio>=0.2.11
+
+# Image processing (for app icon)
+pillow>=9.0.0
+
+# Build tools (optional, for creating standalone app)
+# pyinstaller>=6.0.0

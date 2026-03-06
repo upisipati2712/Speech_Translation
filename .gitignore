@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.spec
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+*.icns
+app_icon.iconset/
+app_icon.png
+
+# Distribution
+NovaSonicTranslator_Distribution/
+*.zip
+
+# Audio files
+*.wav
+translation_*.wav
+translator_log_*.txt
+
+# Backup files
+*.backup
+*.bak
+
+# AWS credentials (never commit these!)
+.env
+credentials.txt
